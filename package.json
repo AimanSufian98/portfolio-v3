@@ -1,0 +1,11 @@
+{
+  "name": "aiman-portfolio-v3",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aiman Sufian — Personal Brand Portfolio V3 (Editorial Deep Forest & Warm Ivory edition)",
+  "scripts": {
+    "build": "node scripts/build-v3.mjs",
+    "preview": "node scripts/preview-v3.mjs"
+  }
+}
