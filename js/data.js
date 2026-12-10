@@ -10,7 +10,6 @@ window.PORTFOLIO_V3 = {
     location: "Petaling Jaya / Kuala Lumpur",
     timezone: "UTC+8",
     email: "aiman.sufian98@gmail.com",
-    pantasEmail: "pantas.studio26@gmail.com",
     linkedin: "https://www.linkedin.com/in/aimansufian",
     github: "https://github.com/AimanSufian98",
     portrait: "./assets/images/portrait.jpg",
@@ -58,10 +57,10 @@ window.PORTFOLIO_V3 = {
     {
       number: 11000,
       prefix: "RM",
-      suffix: "",
-      display: "RM11,000",
-      label: "Agency production costs saved",
-      detail: "Introduced and ran an in-house AI visual workflow for social and on-ground campaign assets in 2026.",
+      suffix: "+",
+      display: "RM11,000+",
+      label: "Est. agency costs saved (conservative)",
+      detail: "Conservative estimate (benchmarked at RM100 per visual adaptation) from introducing and running an in-house AI visual workflow for social and on-ground assets in 2026.",
       scope: "Individual Initiative",
       pathway: "digital",
     },
@@ -143,7 +142,7 @@ window.PORTFOLIO_V3 = {
         },
         {
           title: "AI Adoption & Marketing Operations",
-          text: "Saved RM11,000 in 2026 agency costs via in-house AI visuals, built 8 reusable Claude skills & a multi-agent workflow, automated Drive-to-A&P quotation tracking, prototyped the Oligo website for agency launch, and delivered a 3-day AI workshop for 10 staff.",
+          text: "Delivered an estimated RM11,000+ in 2026 agency cost savings (conservative benchmark at RM100 per visual adaptation) via in-house AI visuals, built 8 reusable Claude skills & a multi-agent workflow, automated Drive-to-A&P quotation tracking, prototyped the Oligo website for agency launch, and delivered a 3-day AI workshop for 10 staff.",
         },
       ],
     },
@@ -284,7 +283,8 @@ window.PORTFOLIO_V3 = {
         },
         {
           src: "./assets/images/oligo-350g-pack.jpg",
-          caption: "Oligo 350g national pack launch (Aug 2026) backed by sales-force distribution contest",
+          caption: "Revised Oligo 350g Putra Refill Pouch (Aug 2026 national launch) — click to enlarge full 3D pack",
+          isPack: true,
         },
       ],
       sections: {
@@ -469,7 +469,7 @@ window.PORTFOLIO_V3 = {
       title: "AI Marketing Transformation — Team Enablement & Workflow Development",
       subtitle:
         "Turning ad-hoc AI experimentation into a structured, human-approved operating model for a lean 10-person Brand & Content team.",
-      headlineMetrics: ["RM11,000 Saved (2026)", "8 Custom Claude Skills", "10 Staff Enabled"],
+      headlineMetrics: ["RM11,000+ Est. Saved", "8 Custom Claude Skills", "10 Staff Enabled"],
       visuals: [
         {
           src: "./assets/images/xp-3d-commercial.jpg",
@@ -499,7 +499,7 @@ window.PORTFOLIO_V3 = {
         deliverables:
           "8 reusable Claude skills, Multi-Agent Marketing OS workflow with handoff specs, AI visual production pipeline, team training guidelines, and 3-day workshop curriculum.",
         outcomes:
-          "Saved RM11,000 in external agency visual production costs in 2026 (individual initiative); enabled 10 Brand & Content colleagues with practical, repeatable workflows; and embedded mandatory human review so quality and budget discipline remain intact.",
+          "Delivered a conservative estimate of RM11,000+ in external agency visual production savings in 2026 (benchmarked at RM100 per visual adaptation; individual initiative); enabled 10 Brand & Content colleagues with practical, repeatable workflows; and embedded mandatory human review so quality and budget discipline remain intact.",
         learnings:
           "The hardest part of AI transformation isn’t writing prompts—it’s designing clear human approval gates and workflows simple enough that busy marketers actually reach for them next month.",
         competencies: [
@@ -612,23 +612,6 @@ window.PORTFOLIO_V3 = {
   /* Section 05 — Built Independently (strict ownership & lifecycle clarity) */
   independentProjects: [
     {
-      id: "pantas-studio",
-      name: "Pantas Studio",
-      ownership: "Independent Venture",
-      status: "Active Studio · Spec & Client Pathways",
-      tone: "forest",
-      tagline: "Brand thinking. AI speed.",
-      description:
-        "An independent AI-enabled creative studio founded by Aiman for Malaysian consumer and D2C brands—focused on commercial key visuals, short-form Meta/TikTok video ads, and structured hook testing.",
-      highlights: [
-        "Starts from the brand brief and Malaysian cultural context rather than generic AI templates.",
-        "Tests distinct creative hooks (attention, CTR, cost-per-purchase) while holding core edit structure constant.",
-        "Pitch decks include clearly labelled speculative concepts (e.g., Nudecco hook tests, Green Doors concept)—distinguished transparently from paid client commissions.",
-      ],
-      ctaLabel: "Inquire via Pantas Studio",
-      ctaHref: "mailto:pantas.studio26@gmail.com?subject=Pantas%20Studio%20Inquiry",
-    },
-    {
       id: "wedding-event-os",
       name: "Wedding Event OS",
       ownership: "Independent Personal Project",
@@ -738,7 +721,7 @@ window.PORTFOLIO_V3 = {
         headline: "Audit real return honestly—separating reach, sales, and cost.",
         description:
           "Track cost-per-view, agency savings, sell-in velocity, and operational reliability with transparent spreadsheets, audit logs, and Power BI dashboards.",
-        proof: "Audited Absolut Bazaar at 2.2M+ reach & RM0.013/view; tracked RM11K verified 2026 AI visual savings; validated Tableau/Qlik BI outputs.",
+        proof: "Audited Absolut Bazaar at 2.2M+ reach & RM0.013/view; tracked RM11K+ conservative 2026 AI visual savings (at RM100/adaptation); validated Tableau/Qlik BI outputs.",
       },
       {
         step: "06",
