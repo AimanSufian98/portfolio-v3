@@ -222,7 +222,7 @@
               ${cs.visuals
                 .map(
                   (v, vIdx) => `
-                <button type="button" class="case-visual-btn" data-case="${cs.id}" data-vidx="${vIdx}" aria-label="Enlarge image: ${escapeHtml(v.caption)}">
+                <button type="button" class="case-visual-btn${v.isPack ? " is-pack" : ""}" data-case="${cs.id}" data-vidx="${vIdx}" aria-label="Enlarge image: ${escapeHtml(v.caption)}">
                   <img src="${v.src}" alt="${escapeHtml(v.caption)}" loading="lazy" />
                   <span>${escapeHtml(v.caption)}</span>
                 </button>`
@@ -310,7 +310,7 @@
       btn.addEventListener("click", () => {
         const cs = DATA.caseStudies.find((c) => c.id === btn.dataset.case);
         const vis = cs && cs.visuals && cs.visuals[Number(btn.dataset.vidx)];
-        if (vis) openLightbox(vis.src, vis.caption);
+        if (vis) openLightbox(vis.src, vis.caption, Boolean(vis.isPack));
       });
     });
   }
@@ -432,13 +432,13 @@
   }
 
   /* ---------- Lightbox Modal ---------- */
-  function openLightbox(src, caption) {
+  function openLightbox(src, caption, isPack = false) {
     const root = document.getElementById("lightbox-root");
     root.innerHTML = `
       <div class="lightbox-backdrop" role="dialog" aria-modal="true" id="v3-lightbox">
         <div class="lightbox-panel" id="v3-lightbox-panel">
           <button type="button" class="lightbox-close" id="v3-lightbox-close" aria-label="Close image preview">×</button>
-          <div class="lightbox-media">
+          <div class="lightbox-media${isPack ? " is-pack" : ""}">
             <img src="${src}" alt="${escapeHtml(caption)}" />
           </div>
           <div class="lightbox-caption">${escapeHtml(caption)}</div>

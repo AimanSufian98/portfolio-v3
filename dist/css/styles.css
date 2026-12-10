@@ -828,6 +828,13 @@ ul {
   display: block;
 }
 
+.case-visual-btn.is-pack img {
+  aspect-ratio: 4 / 3.4;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 10px 12px;
+}
+
 .case-visual-btn span {
   padding: 10px 12px;
   font-size: 0.8rem;
@@ -962,12 +969,6 @@ ul {
 .ind-card:hover {
   border-color: var(--lime);
   transform: translateY(-2px);
-}
-
-.ind-card:first-child {
-  grid-column: 1 / -1;
-  background: rgba(217, 238, 149, 0.07);
-  border-color: rgba(217, 238, 149, 0.34);
 }
 
 .ind-badges {
@@ -1338,7 +1339,7 @@ ul {
 
 .contact-columns {
   display: grid;
-  grid-template-columns: 1.3fr 1.1fr 0.7fr;
+  grid-template-columns: 1.4fr 0.7fr;
   gap: 28px;
   padding-top: 32px;
   border-top: 1px solid var(--hairline-dark);
@@ -1357,21 +1358,6 @@ ul {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-}
-
-.contact-pantas-copy {
-  font-size: 0.9rem;
-  color: rgba(245, 243, 236, 0.76);
-  margin-bottom: 10px;
-  max-width: 340px;
-}
-
-.pantas-link {
-  font-family: var(--font-mono);
-  font-size: 0.84rem;
-  color: var(--lime);
-  text-decoration: underline;
-  text-underline-offset: 4px;
 }
 
 .profile-links {
@@ -1421,7 +1407,7 @@ ul {
 .lightbox-panel {
   position: relative;
   width: min(920px, 100%);
-  max-height: 92vh;
+  max-height: 94vh;
   overflow: auto;
   background: var(--ivory-elevated);
   border-radius: var(--radius-md);
@@ -1448,13 +1434,25 @@ ul {
   background: #121a16;
   display: grid;
   place-items: center;
-  max-height: 70vh;
+  max-height: 76vh;
+}
+
+.lightbox-media.is-pack {
+  background: #ffffff;
+  padding: 20px;
+  max-height: 82vh;
 }
 
 .lightbox-media img {
   max-width: 100%;
-  max-height: 70vh;
+  max-height: 76vh;
   display: block;
+}
+
+.lightbox-media.is-pack img {
+  max-height: 78vh;
+  width: auto;
+  object-fit: contain;
 }
 
 .lightbox-caption {
